@@ -1,5 +1,5 @@
 name = "vless-github"
-main = "Vless_workers_pages/_worker明.js"
+main = "Vless_workers_pages/_worker.js"
 compatibility_date = "2026-12-30"
 
 
