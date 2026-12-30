@@ -845,8 +845,8 @@ async function handleUDPOutBound(webSocket, cloudflareResponseHeader, log) {
  * @returns {string}
  */
 function get\u0076\u006c\u0065\u0073\u0073Config(userID, hostName) {
-  const w\u0076\u006c\u0065\u0073\u0073ws = `\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${CDNIP}:8880?encryption=none&security=none&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#${hostName}`;
-  const p\u0076\u006c\u0065\u0073\u0073wstls = `\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${CDNIP}:8443?encryption=none&security=tls&type=ws&host=${hostName}&sni=${hostName}&fp=random&path=%2F%3Fed%3D2560#${hostName}`;
+  const w\u0076\u006c\u0065\u0073\u0073ws = `\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${CDNIP}:8880?encryption=none&security=none&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#${hostName}`;
+  const p\u0076\u006c\u0065\u0073\u0073wstls = `\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${CDNIP}:8443?encryption=none&security=tls&type=ws&host=${hostName}&sni=${hostName}&fp=random&path=%2F%3Fed%3D2048#${hostName}`;
   const note = `甬哥博客地址：https://ygkkk.blogspot.com\n甬哥YouTube频道：https://www.youtube.com/@ygkkk\n甬哥TG电报群组：https://t.me/ygkkktg\n甬哥TG电报频道：https://t.me/ygkkktgpd\n\nProxyIP全局运行中：${proxyIP}:${proxyPort}`;
   const ty = `https://${hostName}/${userID}/ty`
   const cl = `https://${hostName}/${userID}/cl`
@@ -855,10 +855,10 @@ function get\u0076\u006c\u0065\u0073\u0073Config(userID, hostName) {
   const pcl = `https://${hostName}/${userID}/pcl`
   const psb = `https://${hostName}/${userID}/psb`
 
-  const wk\u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP1}:${PT1}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V1_${IP1}_${PT1}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP2}:${PT2}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V2_${IP2}_${PT2}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP3}:${PT3}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V3_${IP3}_${PT3}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP4}:${PT4}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V4_${IP4}_${PT4}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP5}:${PT5}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V5_${IP5}_${PT5}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP6}:${PT6}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V6_${IP6}_${PT6}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP7}:${PT7}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V7_${IP7}_${PT7}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V13_${IP13}_${PT13}`);
+  const wk\u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP1}:${PT1}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V1_${IP1}_${PT1}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP2}:${PT2}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V2_${IP2}_${PT2}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP3}:${PT3}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V3_${IP3}_${PT3}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP4}:${PT4}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V4_${IP4}_${PT4}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP5}:${PT5}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V5_${IP5}_${PT5}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP6}:${PT6}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V6_${IP6}_${PT6}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP7}:${PT7}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V7_${IP7}_${PT7}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V13_${IP13}_${PT13}`);
 
 
-  const pg\u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V13_${IP13}_${PT13}`);	
+  const pg\u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V13_${IP13}_${PT13}`);	
 
 	
   const noteshow = note.replace(/\n/g, '<br>');
@@ -930,7 +930,7 @@ ${displayHtml}
                 <li>用户ID(uuid)：${userID}</li>
                 <li>传输协议(network)：ws 或者 websocket</li>
                 <li>伪装域名(host)：${hostName}</li>
-                <li>路径(path)：/?ed=2560</li>
+                <li>路径(path)：/?ed=2048</li>
 		<li>传输安全(TLS)：关闭</li>
             </ul>
             <hr>
@@ -961,7 +961,7 @@ ${displayHtml}
                 <li>用户ID(uuid)：${userID}</li>
                 <li>传输协议(network)：ws 或者 websocket</li>
                 <li>伪装域名(host)：${hostName}</li>
-                <li>路径(path)：/?ed=2560</li>
+                <li>路径(path)：/?ed=2048</li>
                 <li>传输安全(TLS)：开启</li>
                 <li>跳过证书验证(allowlnsecure)：false</li>
 			</ul>
@@ -1079,7 +1079,7 @@ ${displayHtml}
                 <li>用户ID(uuid)：${userID}</li>
                 <li>传输协议(network)：ws 或者 websocket</li>
                 <li>伪装域名(host)：${hostName}</li>
-                <li>路径(path)：/?ed=2560</li>
+                <li>路径(path)：/?ed=2048</li>
                 <li>传输安全(TLS)：开启</li>
                 <li>跳过证书验证(allowlnsecure)：false</li>
 			</ul>
@@ -1161,7 +1161,7 @@ ${displayHtml}
 }
 
 function gettyConfig(userID, hostName) {
-	const \u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP1}:${PT1}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V1_${IP1}_${PT1}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP2}:${PT2}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V2_${IP2}_${PT2}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP3}:${PT3}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V3_${IP3}_${PT3}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP4}:${PT4}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V4_${IP4}_${PT4}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP5}:${PT5}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V5_${IP5}_${PT5}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP6}:${PT6}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V6_${IP6}_${PT6}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP7}:${PT7}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V7_${IP7}_${PT7}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V13_${IP13}_${PT13}`);
+	const \u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP1}:${PT1}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V1_${IP1}_${PT1}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP2}:${PT2}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V2_${IP2}_${PT2}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP3}:${PT3}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V3_${IP3}_${PT3}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP4}:${PT4}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V4_${IP4}_${PT4}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP5}:${PT5}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V5_${IP5}_${PT5}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP6}:${PT6}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V6_${IP6}_${PT6}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP7}:${PT7}?encryption=none&security=none&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V7_${IP7}_${PT7}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V13_${IP13}_${PT13}`);
 		return `${\u0076\u006c\u0065\u0073\u0073share}`
 	}
 
@@ -1205,7 +1205,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1218,7 +1218,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1231,7 +1231,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1244,7 +1244,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1257,7 +1257,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1270,7 +1270,7 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1284,7 +1284,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1298,7 +1298,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1312,7 +1312,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1326,7 +1326,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1340,7 +1340,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1354,7 +1354,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1368,7 +1368,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1564,7 +1564,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1581,7 +1581,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1598,7 +1598,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1615,7 +1615,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1632,7 +1632,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1649,7 +1649,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1666,7 +1666,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1692,7 +1692,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1718,7 +1718,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1744,7 +1744,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1770,7 +1770,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1796,7 +1796,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1822,7 +1822,7 @@ return `{
 				"${hostName}"
 			  ]
 			},
-			"path": "/?ed=2560",
+			"path": "/?ed=2048",
 			"type": "ws"
 		  },
 		  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -1936,7 +1936,7 @@ return `{
 }
 
 function getptyConfig(userID, hostName) {
-	const \u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2560#CF_V13_${IP13}_${PT13}`);	
+	const \u0076\u006c\u0065\u0073\u0073share = btoa(`\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP8}:${PT8}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V8_${IP8}_${PT8}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP9}:${PT9}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V9_${IP9}_${PT9}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP10}:${PT10}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V10_${IP10}_${PT10}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP11}:${PT11}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V11_${IP11}_${PT11}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP12}:${PT12}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V12_${IP12}_${PT12}\n\u0076\u006c\u0065\u0073\u0073\u003A//${userID}\u0040${IP13}:${PT13}?encryption=none&security=tls&sni=${hostName}&fp=randomized&type=ws&host=${hostName}&path=%2F%3Fed%3D2048#CF_V13_${IP13}_${PT13}`);	
 		return `${\u0076\u006c\u0065\u0073\u0073share}`
 	}
 	
@@ -1981,7 +1981,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -1995,7 +1995,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -2009,7 +2009,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -2023,7 +2023,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -2037,7 +2037,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -2051,7 +2051,7 @@ proxies:
   network: ws
   servername: ${hostName}
   ws-opts:
-    path: "/?ed=2560"
+    path: "/?ed=2048"
     headers:
       Host: ${hostName}
 
@@ -2228,7 +2228,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -2254,7 +2254,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -2280,7 +2280,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -2306,7 +2306,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -2332,7 +2332,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
@@ -2358,7 +2358,7 @@ return `{
 					"${hostName}"
 				  ]
 				},
-				"path": "/?ed=2560",
+				"path": "/?ed=2048",
 				"type": "ws"
 			  },
 			  "type": "\u0076\u006c\u0065\u0073\u0073",
